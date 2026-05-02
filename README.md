@@ -18,4 +18,15 @@ Fitur yang Diimplementasikan
 [x] Responsif terhadap keyboard
 
 Screenshoot
-(
+![Notes Screenshot](assets/Notes.jpeg)
+
+Cara Menjalankan Project
+1. Buka terminal pada folder project
+2. Install dependencies dengan perintah:
+npm install
+3. Jalankan aplikasi dengan perintah:
+npx expo start
+4. Scan QR code menggunakan Expo Go di HP Android atau Camera di iPhone
+
+Catatan
+Pastikan sudah menginstall Node.js dan Expo CLI sebelum menjalankan project. Disarankan menjalankan aplikasi menggunakan HP fisik agar tampilan lebih optimal.
